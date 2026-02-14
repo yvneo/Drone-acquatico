@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./Ex-1/tools"
+    ]
+}
